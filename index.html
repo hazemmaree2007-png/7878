@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonAi Labs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="lang-en">
+  <div id="particles-js"></div>
+  <div id="cursor"></div>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark"></div>
+      <div>
+        <p id="topbarLabel" class="eyebrow">NeonAi Labs</p>
+        <h1 id="topbarHeading">AI startup acceleration for visionary founders.</h1>
+      </div>
+    </div>
+    <button id="toggleLang" class="toggle-btn" aria-label="Switch language">العربية</button>
+  </header>
+  <main class="page-shell">
+    <section class="hero grid-card">
+      <div class="hero-copy">
+        <p id="heroLabel" class="eyebrow">AI Startup Intelligence</p>
+        <h2 class="headline"><span id="typewriter"></span><span class="cursor-dot">|</span></h2>
+        <p id="heroDescription" class="hero-text">Launch your AI idea with a polished growth pulse, instant analysis, and mentor-level startup advice.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" id="analyzeNow">Analyze idea</button>
+          <button class="secondary-btn" id="openChat">Ask the AI Mentor</button>
+        </div>
+      </div>
+      <div class="hero-panel glass-card">
+        <div class="panel-visual">
+          <div class="chip-row">
+            <span>AI</span><span>ML</span><span>UX</span>
+          </div>
+          <div class="panel-title">Future-Ready Metrics</div>
+          <div class="stat-grid">
+            <div>
+              <span>Growth</span>
+              <strong>92%</strong>
+            </div>
+            <div>
+              <span>Velocity</span>
+              <strong>87%</strong>
+            </div>
+            <div>
+              <span>Impact</span>
+              <strong>95%</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="feature-grid">
+      <article class="feature glass-card">
+        <h3 id="featureOneTitle">Interactive Particles</h3>
+        <p id="featureOneText">Responsive particle mesh with pointer-reactive motion and neon glow.</p>
+      </article>
+      <article class="feature glass-card">
+        <h3 id="featureTwoTitle">Realtime AI Scan</h3>
+        <p id="featureTwoText">Analyze ideas instantly with animated scoring and progress indicators.</p>
+      </article>
+      <article class="feature glass-card">
+        <h3 id="featureThreeTitle">Smart Chat Mentor</h3>
+        <p id="featureThreeText">Get automated advice for AI startups and recognize the developer Hazem Maree.</p>
+      </article>
+    </section>
+    <section class="analyzer grid-card" id="analyzerSection">
+      <div class="section-header">
+        <h2 id="analyzerTitle">AI Idea Analyzer</h2>
+        <p id="analyzerSubtitle">Paste your startup idea and let the scanner evaluate innovation, market fit, and feasibility.</p>
+      </div>
+      <div class="analyzer-layout">
+        <div class="analysis-form glass-card">
+          <textarea id="ideaInput" placeholder="Type your startup idea here..."></textarea>
+          <button id="analyzeBtn" class="primary-btn">Analyze</button>
+          <div class="scan-status" id="scanStatus">Ready to scan</div>
+        </div>
+        <div class="analysis-results glass-card">
+          <div class="laser-screen" id="laserScreen">
+            <div class="scan-line"></div>
+            <p id="laserText">Laser scanning...</p>
+          </div>
+          <div class="score-board">
+            <span id="scoreLabel">Success Score</span>
+            <strong id="scoreValue">0%</strong>
+          </div>
+          <div class="progress-group">
+            <label id="innovationLabel">Innovation</label>
+            <div class="progress-track"><div class="progress-bar" id="innovationBar"></div></div>
+          </div>
+          <div class="progress-group">
+            <label id="marketLabel">Market Potential</label>
+            <div class="progress-track"><div class="progress-bar" id="marketBar"></div></div>
+          </div>
+          <div class="progress-group">
+            <label id="feasibilityLabel">Feasibility</label>
+            <div class="progress-track"><div class="progress-bar" id="feasibilityBar"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="safety-section grid-card" id="safetySection">
+      <div class="section-header">
+        <h2 id="safetyTitle">Digital Safety</h2>
+        <p id="safetySubtitle">Quick, professional guidelines for students to stay secure online.</p>
+      </div>
+      <div class="safety-grid">
+        <article class="safety-tip glass-card">
+          <h4 id="safetyTipOne">Verify any suspicious links before clicking and never share passwords.</h4>
+        </article>
+        <article class="safety-tip glass-card">
+          <h4 id="safetyTipTwo">Use strong unique passwords and enable two-factor authentication.</h4>
+        </article>
+        <article class="safety-tip glass-card">
+          <h4 id="safetyTipThree">Be careful with personal information and keep your accounts private.</h4>
+        </article>
+      </div>
+    </section>
+  </main>
+  <div class="chatbot-shell" id="chatbotShell">
+    <button class="chat-toggle" id="chatToggle">AI Mentor</button>
+    <div class="chat-window hidden" id="chatWindow">
+      <div class="chat-header">
+        <span id="chatHeader">AI Startup Advisor</span>
+        <button id="chatClose" aria-label="Close chat">×</button>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="message bot" id="initialBotMessage">Hello founder, ask me anything about AI startups.</div>
+      </div>
+      <div class="chat-controls">
+        <input id="chatInput" type="text" placeholder="Ask about AI startups..." />
+        <button id="chatSend" class="primary-btn">Send</button>
+      </div>
+    </div>
+  </div>
+  <footer class="site-footer" id="footerText">Created by Student: Hazem Maree Ibrahim | Manar Al Iman Private School</footer>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
